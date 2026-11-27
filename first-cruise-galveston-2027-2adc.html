@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--PMTP_FRESH--><meta name="pmtp-build" content="mwzk0o9a9f7gat"><script>(function(){var V="mwzk0o9a9f7gat",N="pmtp-"+"build",last=0;var RX=new RegExp("<meta name=\""+N+"\" content=\"([^\"]+)\"");function read(r){if(!r.ok)return"";if(!r.body||!r.body.getReader||!window.TextDecoder)return r.text();var rd=r.body.getReader(),dec=new TextDecoder(),buf="";function pump(){return rd.read().then(function(x){if(x.done)return buf;buf+=dec.decode(x.value,{stream:true});if(RX.test(buf)||buf.length>65536){try{rd.cancel()}catch(e){}return buf}return pump()})}return pump()}function go(v){var q=new URLSearchParams(location.search),t=q.get("pv")===v?(+q.get("pt")||1):0;if(t>=3)return;q.set("pv",v);q.set("pt",String(t+1));location.replace(location.pathname+"?"+q.toString()+location.hash)}function check(){var n=Date.now();if(n-last<60000||!window.fetch)return;last=n;fetch(location.pathname+"?pmtpcheck="+n,{cache:"no-store"}).then(read).then(function(t){var m=RX.exec(t||"");if(m&&m[1]!==V)go(m[1])}).catch(function(){})}if(document.readyState==="complete")setTimeout(check,1500);else addEventListener("load",function(){setTimeout(check,1500)});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")check()});})();</script><!--/PMTP_FRESH-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex">
+<title>Five Nights from Galveston | Point Me to Paradise Travel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --aqua-pale: #C4E4E1;
+  --aqua-mist: #EAF3F2;
+  --aqua: #75AFB1;
+  --aqua-dark: #4F8A8C;
+  --sand: #ECE7DC;
+  --sand-light: #F4F1E9;
+  --gold-whisper: #D6C8A8;
+  --white: #FFFFFF;
+  --paper: #FBFDFD;
+  --ink: #2B2420;
+  --ink-soft: #6B6359;
+  --line: #E5E9E8;
+}
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'DM Sans', sans-serif; font-size: 16px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 500; color: var(--ink); margin: 0; }
+a { color: var(--aqua-dark); }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+.kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: var(--aqua-dark); }
+.sub { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; color: var(--ink-soft); margin: 10px 0 0; }
+.hair { width: 60px; height: 1px; background: var(--gold-whisper); margin: 22px auto; border: 0; }
+
+.hero { background: linear-gradient(180deg, var(--aqua-mist) 0%, var(--paper) 100%); padding: 88px 24px 64px; text-align: center; border-bottom: 1px solid var(--line); }
+.hero h1 { font-size: clamp(38px, 6vw, 60px); margin-top: 18px; line-height: 1.12; }
+.hero .tag { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(19px, 2.2vw, 23px); color: var(--ink-soft); margin: 0; }
+
+.overview { background: var(--white); border-bottom: 1px solid var(--line); }
+.overview-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding: 30px 0; text-align: center; }
+.overview-grid svg { width: 20px; height: 20px; color: var(--aqua-dark); }
+.overview-grid .lbl { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft); margin-top: 6px; }
+.overview-grid .val { font-size: 15px; font-weight: 500; }
+
+.value { background: var(--sand-light); padding: 64px 0; text-align: center; }
+.value h2 { font-size: 32px; }
+.value-grid { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 40px; text-align: center; }
+.value-item { padding: 0 30px; border-left: 1px solid var(--gold-whisper); }
+.value-item:first-child { border-left: 0; }
+.value-item svg { width: 28px; height: 28px; color: var(--aqua-dark); }
+.value-item h3 { font-size: 21px; margin: 12px 0 10px; }
+.value-item p { font-size: 15px; color: var(--ink-soft); margin: 0; }
+
+section.block { padding: 64px 0; }
+section.band { background: var(--aqua-mist); }
+.sec-head { text-align: center; margin-bottom: 36px; }
+.sec-head h2 { font-size: clamp(28px, 4vw, 36px); }
+.intro { max-width: 720px; margin: 0 auto; text-align: center; font-size: 17px; }
+
+.ship-context { background: var(--sand-light); border-left: 3px solid var(--aqua-dark); padding: 22px 26px; margin-bottom: 32px; font-size: 15px; line-height: 1.7; }
+section.band .ship-context { background: var(--white); }
+.ship-context strong { font-weight: 600; }
+
+.card { background: var(--white); border: 1px solid var(--line); border-radius: 6px; display: grid; grid-template-columns: 1.25fr 1fr; margin-bottom: 26px; overflow: hidden; }
+.card-info { padding: 30px 30px 28px; }
+.card-info h3 { font-size: 25px; margin: 8px 0 4px; }
+.card-info .dates { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 19px; color: var(--ink-soft); margin: 0 0 16px; }
+.route { display: flex; gap: 20px; align-items: flex-start; margin-bottom: 16px; }
+.route .ports { flex: 1; margin-bottom: 0; }
+.route .map { width: 230px; max-width: 46%; height: auto; border: 1px solid var(--line); border-radius: 4px; display: block; }
+.ports small { color: var(--ink-soft); font-size: 12.5px; }
+.strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 32px; }
+.strip figure { margin: 0; }
+.strip img { width: 100%; height: 180px; object-fit: cover; border-radius: 4px; display: block; border: 1px solid var(--line); }
+.strip figcaption { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); margin-top: 6px; text-align: center; }
+.strip.two { grid-template-columns: repeat(2, 1fr); }
+.ports { list-style: none; margin: 0 0 16px; padding: 0; font-size: 15px; }
+.ports li { display: flex; align-items: center; gap: 10px; padding: 3px 0; }
+.ports svg { width: 16px; height: 16px; color: var(--aqua-dark); flex: none; }
+.promo { color: var(--aqua-dark); font-weight: 500; font-size: 12.5px; line-height: 1.6; margin: 0 0 10px; }
+.trade { font-size: 14px; color: var(--ink-soft); margin: 0; }
+.card-rates { background: var(--aqua-mist); padding: 30px; border-left: 1px solid var(--line); }
+.card-rates table { width: 100%; border-collapse: collapse; }
+.card-rates td { padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 15px; vertical-align: top; }
+.card-rates tr:last-child td { border-bottom: 0; }
+.card-rates td.amt { text-align: right; font-family: 'Playfair Display', serif; font-size: 19px; white-space: nowrap; padding-left: 12px; }
+.card-rates td small { display: block; font-size: 12px; color: var(--ink-soft); }
+.pp { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); margin: 14px 0 0; }
+.confirm { font-size: 12.5px; color: var(--ink-soft); margin: 8px 0 0; }
+
+.sail { margin-bottom: 18px; }
+.sail > summary { list-style: none; cursor: pointer; background: var(--white); border: 1px solid var(--line); border-radius: 6px; padding: 18px 24px; min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+.sail > summary::-webkit-details-marker { display: none; }
+.sail[open] > summary { border-color: var(--aqua); border-radius: 6px 6px 0 0; background: var(--aqua-pale); }
+.sail .s-main { display: flex; flex-direction: column; gap: 3px; }
+.sail .s-date { font-family: 'Playfair Display', serif; font-size: 21px; font-weight: 500; }
+.sail .s-ports { font-size: 14px; color: var(--ink-soft); }
+.sail .s-side { display: flex; align-items: center; gap: 16px; text-align: right; white-space: nowrap; }
+.sail .s-from { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); display: block; }
+.sail .s-amt { font-family: 'Playfair Display', serif; font-size: 20px; }
+.sail .chev { width: 20px; height: 20px; color: var(--aqua-dark); transition: transform .2s; flex: none; }
+.sail[open] .chev { transform: rotate(180deg); }
+.sail .card { margin-bottom: 0; border-top: 0; border-radius: 0 0 6px 6px; }
+.tap-hint { text-align: center; font-size: 13px; color: var(--ink-soft); margin: -12px 0 22px; }
+.know { max-width: 760px; margin: 0 auto; }
+.know h4 { font-size: 19px; margin: 26px 0 6px; }
+.know p { margin: 0; font-size: 15.5px; }
+
+.form-box { max-width: 620px; margin: 0 auto; background: var(--white); border: 1px solid var(--line); border-radius: 6px; padding: 34px 30px; }
+.form-box label { display: block; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); margin: 18px 0 6px; }
+.form-box input, .form-box textarea { width: 100%; font-family: 'DM Sans', sans-serif; font-size: 16px; color: var(--ink); background: var(--paper); border: 1px solid var(--aqua); border-radius: 4px; padding: 13px 14px; min-height: 48px; }
+.form-box textarea { min-height: 120px; resize: vertical; }
+.form-box button { margin-top: 24px; width: 100%; min-height: 52px; background: var(--aqua-dark); color: var(--white); border: 0; border-radius: 4px; font-family: 'DM Sans', sans-serif; font-size: 16px; font-weight: 600; letter-spacing: 0.06em; cursor: pointer; }
+#thanksMsg { display: none; text-align: center; max-width: 620px; margin: 0 auto; background: var(--aqua-pale); border-radius: 6px; padding: 34px 26px; }
+#thanksMsg.show { display: block; }
+#thanksMsg h3 { font-size: 24px; margin-bottom: 8px; }
+
+footer { background: var(--sand-light); padding: 52px 0 60px; text-align: center; border-top: 1px solid var(--line); }
+footer .brand { font-size: 12px; font-weight: 600; letter-spacing: 0.26em; text-transform: uppercase; color: var(--aqua-dark); }
+footer .who { font-family: 'Playfair Display', serif; font-size: 20px; margin: 12px 0 4px; }
+footer .contact { font-size: 15px; }
+footer .disclosure { max-width: 720px; margin: 26px auto 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 17px; color: var(--ink-soft); line-height: 1.6; }
+footer .fine { max-width: 720px; margin: 18px auto 0; font-size: 12.5px; color: var(--ink-soft); }
+
+@media (max-width: 768px) {
+  .overview-grid { grid-template-columns: repeat(2, 1fr); }
+  .value-grid { grid-template-columns: 1fr; }
+  .value-item { border-left: 0; padding: 26px 8px; border-top: 1px solid var(--gold-whisper); }
+  .value-item:first-child { border-top: 0; padding-top: 0; }
+  .card { grid-template-columns: 1fr; }
+  .sail > summary { padding: 16px 18px; }
+  .sail .s-date { font-size: 18px; }
+  .route { flex-direction: column; }
+  .route .map { width: 100%; max-width: 100%; }
+  .strip, .strip.two { grid-template-columns: 1fr; }
+  .strip img { height: 220px; }
+  .card-rates { border-left: 0; border-top: 1px solid var(--line); }
+  .card-info, .card-rates { padding: 24px 22px; }
+  section.block { padding: 48px 0; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">Prepared for you</div>
+  <h1>Five Nights from Galveston</h1>
+  <hr class="hair">
+  <p class="tag">Early January sailings to Mexico's Caribbean coast, set side by side for a first cruise.</p>
+</header>
+
+<div class="overview">
+  <div class="wrap overview-grid">
+    <div>
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="7" r="3"/><circle cx="14" cy="8" r="2.3"/><path d="M2 17c0-3 2.2-5 5-5s5 2 5 5M13 12.5c2.6 0 4.6 1.6 4.6 4.2"/></svg>
+      <div class="lbl">Travelers</div><div class="val">2 adults</div>
+    </div>
+    <div>
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="14" height="12.5" rx="1.5"/><path d="M3 8.5h14M7 3v3M13 3v3"/></svg>
+      <div class="lbl">Departures</div><div class="val">December 31 – January 14</div>
+    </div>
+    <div>
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c2.4 2.2 2.4 12.8 0 15M10 2.5c-2.4 2.2-2.4 12.8 0 15"/></svg>
+      <div class="lbl">Region</div><div class="val">Western Caribbean</div>
+    </div>
+    <div>
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12.5h14l-1.6 4H4.6L3 12.5zM5.5 12.5V8.5h9v4M8 8.5V5.5h4v3M10 5.5V3"/></svg>
+      <div class="lbl">Sailing from</div><div class="val">Galveston, Texas</div>
+    </div>
+  </div>
+</div>
+
+<section class="value">
+  <div class="wrap">
+    <h2>Beyond the booking</h2>
+    <p class="sub">What's included with every Point Me to Paradise trip</p>
+    <div class="value-grid">
+      <div class="value-item">
+        <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.5h7.5c1 0 1.5.6 1.5 1.5v15.5c0-1-.6-1.5-1.5-1.5H5V5.5zM23 5.5h-7.5c-1 0-1.5.6-1.5 1.5v15.5c0-1 .6-1.5 1.5-1.5H23V5.5z"/></svg>
+        <h3>The Trip Guide</h3>
+        <p>A document built for your week — restaurants we'd return to, neighborhoods worth the walk, what to skip, the places open on a Sunday. Not pulled from a database. Researched against where you're staying and what you've told us matters.</p>
+      </div>
+      <div class="value-item">
+        <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6.5" width="21" height="15" rx="1.5"/><path d="M4 8l10 7.5L24 8"/></svg>
+        <h3>The Pre-Cruise Email Series</h3>
+        <p>Short, timed emails in the weeks before you sail — online check-in, what to pack, how embarkation day works at the Galveston terminal, what's worth reserving ahead and what can wait until you're on board.</p>
+      </div>
+      <div class="value-item">
+        <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5l8.5 3.2v6.5c0 5.2-3.6 9.2-8.5 11.3-4.9-2.1-8.5-6.1-8.5-11.3V6.7L14 3.5z"/><path d="M10 14l3 3 5.5-6"/></svg>
+        <h3>Best-Rate Assurance</h3>
+        <p>Every hotel night, cruise rate, and tour in your quote is priced at publicly available rates. If you find the same component for less elsewhere, we'll match it — you don't have to wonder whether you're overpaying for a piece of your trip.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <p class="intro">You asked for around five nights, early January, and the strongest value we can find for a first cruise. Below are four sailings from Galveston on Royal Caribbean's Liberty of the Seas, departing December 31, 2026 and January 4, 9 and 14, 2027: two of five nights and two of four. Every rate is per person for two adults sharing one stateroom, with taxes, fees and port expenses included.</p>
+  </div>
+</section>
+
+<section class="block band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Royal Caribbean</div>
+      <h2>Liberty of the Seas</h2>
+      <p class="sub">Two five-night sailings to the same two ports, and two four-night runs to Cozumel.</p>
+    </div>
+    <div class="ship-context">
+      <strong>About the ship.</strong> Liberty of the Seas is a Freedom-class ship that entered service in 2007: fifteen decks, room for roughly 3,600 guests. On the top decks are the Perfect Storm waterslides, including the Tidal Wave boomerang slide, a mini golf course with ocean views, and the adults-only Solarium pool. Inside there is an ice rink with skating shows, Broadway-style productions, and movie nights on the pool deck. The two five-night sailings below call at Cozumel and Costa Maya in opposite order; the four-night sailings call at Cozumel only.
+    </div>
+    <div class="strip">
+      <figure><img src="https://contents.odysol.com/content/Images/cruise/8/1093/ship_520.jpg" alt="Liberty of the Seas at sea" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>Liberty of the Seas</figcaption></figure>
+      <figure><img src="https://contents.odysol.com/content/Images/Cruise/8/1093/Gallery/The_Perfect_Storm.jpg" alt="The Perfect Storm waterslides on Liberty of the Seas" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>The Perfect Storm</figcaption></figure>
+      <figure><img src="https://contents.odysol.com/content/Images/Cruise/8/1093/Gallery/Solarium.jpg" alt="The adults-only Solarium pool on Liberty of the Seas" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>Solarium</figcaption></figure>
+      <figure><img src="https://contents.odysol.com/content/Images/Cruise/8/1093/Gallery/Main_Dining.jpg" alt="The main dining room on Liberty of the Seas" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>Main dining room</figcaption></figure>
+      <figure><img src="https://contents.odysol.com/content/Images/Cruise/8/1093/Gallery/Mini_Golf.jpg" alt="Mini golf course on Liberty of the Seas" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>Mini golf</figcaption></figure>
+      <figure><img src="https://contents.odysol.com/content/Images/Cruise/8/1093/Gallery/Pool.jpg" alt="Pool deck on Liberty of the Seas" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>Pool deck</figcaption></figure>
+    </div>
+    <div class="strip two">
+      <figure><img src="https://contents.odysol.com/content/Images/Destination/14/Gallery/Tropical_Sea_In_Cozumel_Mexico.jpg" alt="Shoreline in Cozumel, Mexico" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>Cozumel, Mexico</figcaption></figure>
+      <figure><img src="https://contents.odysol.com/content/Images/Destination/14/Gallery/Beach_In_Costa_Maya_Mexico.jpg" alt="Beach in Costa Maya, Mexico" loading="lazy" onerror="this.parentNode.style.display='none'"><figcaption>Costa Maya, Mexico</figcaption></figure>
+    </div>
+
+    <p class="tap-hint">Tap a sailing to open its ports, route map and full rates.</p>
+    <details class="sail">
+      <summary>
+        <span class="s-main"><span class="kicker">4 nights · Royal Caribbean · New Year's Eve</span><span class="s-date">Thursday, December 31, 2026 – Monday, January 4, 2027</span><span class="s-ports">Cozumel</span></span>
+        <span class="s-side"><span><span class="s-from">Inside from</span><span class="s-amt">Est. $749</span></span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7.5l5 5 5-5"/></svg></span>
+      </summary>
+      <article class="card">
+      <div class="card-info">
+        <div class="kicker">4 nights · Royal Caribbean · New Year's Eve</div>
+        <h3>Liberty of the Seas</h3>
+        <p class="dates">Thursday, December 31, 2026 – Monday, January 4, 2027</p>
+        <div class="route"><ul class="ports">
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg>Galveston, Texas</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg>Cozumel, Mexico</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg>Galveston, Texas</li>
+        </ul><img class="map" src="https://contents.odysol.com/content/Images/Itineraries/GLS_CZM_GLS.jpg" alt="Route map: Galveston to Cozumel and back" loading="lazy" onerror="this.style.display='none'"></div>
+        <p class="promo">$50 onboard credit per couple on the inside, oceanview and balcony rates shown. The Spacious Ocean View Stateroom with Balcony rate carries Royal Caribbean's Cyber Bonus onboard credit (up to $50) when booked and deposited by December 1.</p>
+        <p class="trade">The honest trade: you ring in the new year at sea, and you pay holiday pricing for it. These rates run roughly double the January 9 sailing for one fewer night and one port instead of two. The inside, oceanview and balcony rates are Royal Caribbean's last-minute fares: non-refundable deposit, and Royal Caribbean assigns your stateroom's location. No suites remain on this sailing.</p>
+      </div>
+      <div class="card-rates">
+        <table>
+          <tr><td>Inside</td><td class="amt" data-rate="749.02">Est. $749</td></tr>
+          <tr><td>Oceanview</td><td class="amt" data-rate="849.02">Est. $849</td></tr>
+          <tr><td>Balcony</td><td class="amt" data-rate="949.02">Est. $949</td></tr>
+          <tr><td>Spacious Ocean View Stateroom with Balcony</td><td class="amt" data-rate="1305.52">Est. $1,306</td></tr>
+          <tr><td>Suite</td><td class="amt">&mdash;</td></tr>
+        </table>
+        <p class="pp">Per person · double occupancy</p>
+        <p class="confirm">Taxes and fees included. Final pricing confirmed by Christina before booking.</p>
+      </div>
+    </article>
+    </details>
+
+    <details class="sail">
+      <summary>
+        <span class="s-main"><span class="kicker">5 nights · Royal Caribbean</span><span class="s-date">Monday, January 4 – Saturday, January 9, 2027</span><span class="s-ports">Cozumel and Costa Maya</span></span>
+        <span class="s-side"><span><span class="s-from">Inside from</span><span class="s-amt">Est. $469</span></span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7.5l5 5 5-5"/></svg></span>
+      </summary>
+      <article class="card">
+      <div class="card-info">
+        <div class="kicker">5 nights · Royal Caribbean</div>
+        <h3>Liberty of the Seas</h3>
+        <p class="dates">Monday, January 4 – Saturday, January 9, 2027</p>
+        <div class="route"><ul class="ports">
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg>Galveston, Texas</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg><span>Cozumel, Mexico <small>· 7:00 AM to 5:00 PM</small></span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg><span>Puerto Costa Maya, Mexico <small>· 7:00 AM to 2:00 PM</small></span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg>Galveston, Texas</li>
+        </ul><img class="map" src="https://contents.odysol.com/content/Images/Itineraries/GLS_CZM_CST_GLS.jpg" alt="Route map: Galveston to Cozumel, Costa Maya and back" loading="lazy" onerror="this.style.display='none'"></div>
+        <p class="promo">$50 onboard credit per couple when you book with us. Royal Caribbean's Cyber Bonus onboard credit (up to $25 inside or oceanview, $50 balcony, $100 suite) applies to qualifying fares booked and deposited by December 1.</p>
+        <p class="trade">The honest trade: this is the earlier date, and it runs about $50 to $120 more per person than January 9 for the same ship and ports.</p>
+      </div>
+      <div class="card-rates">
+        <table>
+          <tr><td>Inside</td><td class="amt" data-rate="468.59">Est. $469</td></tr>
+          <tr><td>Oceanview</td><td class="amt" data-rate="499.09">Est. $499</td></tr>
+          <tr><td>Balcony</td><td class="amt" data-rate="598.59">Est. $599</td></tr>
+          <tr><td>Suite</td><td class="amt" data-rate="1949.41">Est. $1,949</td></tr>
+        </table>
+        <p class="pp">Per person · double occupancy</p>
+        <p class="confirm">Taxes and fees included. Final pricing confirmed by Christina before booking.</p>
+      </div>
+    </article>
+    </details>
+
+    <details class="sail">
+      <summary>
+        <span class="s-main"><span class="kicker">5 nights · Royal Caribbean</span><span class="s-date">Saturday, January 9 – Thursday, January 14, 2027</span><span class="s-ports">Costa Maya and Cozumel</span></span>
+        <span class="s-side"><span><span class="s-from">Inside from</span><span class="s-amt">Est. $349</span></span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7.5l5 5 5-5"/></svg></span>
+      </summary>
+      <article class="card">
+      <div class="card-info">
+        <div class="kicker">5 nights · Royal Caribbean</div>
+        <h3>Liberty of the Seas</h3>
+        <p class="dates">Saturday, January 9 – Thursday, January 14, 2027</p>
+        <div class="route"><ul class="ports">
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg>Galveston, Texas</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg><span>Puerto Costa Maya, Mexico <small>· noon to 7:00 PM</small></span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg><span>Cozumel, Mexico <small>· 7:00 AM to 5:00 PM</small></span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg>Galveston, Texas</li>
+        </ul><img class="map" src="https://contents.odysol.com/content/Images/Itineraries/GLS_CST_CZM_GLS.jpg" alt="Route map: Galveston to Costa Maya, Cozumel and back" loading="lazy" onerror="this.style.display='none'"></div>
+        <p class="promo">$50 onboard credit per couple on every fare when you book with us. The Sunset Ocean View Stateroom with Balcony, Spacious Ocean View Stateroom with Balcony and Junior Suite fares also carry Royal Caribbean's Cyber Bonus onboard credit (up to $50 balcony, up to $100 suite) when booked and deposited by December 1.</p>
+        <p class="trade">The honest trade: the inside, oceanview and balcony rates are Royal Caribbean's last-minute fares. They are the lowest on the ship, and in exchange Royal Caribbean assigns your stateroom's location and the deposit is non-refundable. The Sunset and Spacious balcony staterooms cost about $210 and $220 more per person than the entry balcony; with those you choose the stateroom yourself, and the deposit is still non-refundable.</p>
+      </div>
+      <div class="card-rates">
+        <table>
+          <tr><td>Inside</td><td class="amt" data-rate="348.94">Est. $349</td></tr>
+          <tr><td>Oceanview</td><td class="amt" data-rate="448.94">Est. $449</td></tr>
+          <tr><td>Balcony</td><td class="amt" data-rate="498.94">Est. $499</td></tr>
+          <tr><td>Sunset Ocean View Stateroom with Balcony</td><td class="amt" data-rate="708.94">Est. $709</td></tr>
+          <tr><td>Spacious Ocean View Stateroom with Balcony</td><td class="amt" data-rate="718.94">Est. $719</td></tr>
+          <tr><td>Junior Suite</td><td class="amt" data-rate="1419.44">Est. $1,419</td></tr>
+        </table>
+        <p class="pp">Per person · double occupancy</p>
+        <p class="confirm">Taxes and fees included. Final pricing confirmed by Christina before booking.</p>
+      </div>
+    </article>
+    </details>
+
+    <details class="sail">
+      <summary>
+        <span class="s-main"><span class="kicker">4 nights · Royal Caribbean</span><span class="s-date">Thursday, January 14 – Monday, January 18, 2027</span><span class="s-ports">Cozumel</span></span>
+        <span class="s-side"><span><span class="s-from">Inside from</span><span class="s-amt">Est. $379</span></span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7.5l5 5 5-5"/></svg></span>
+      </summary>
+      <article class="card">
+      <div class="card-info">
+        <div class="kicker">4 nights · Royal Caribbean</div>
+        <h3>Liberty of the Seas</h3>
+        <p class="dates">Thursday, January 14 – Monday, January 18, 2027</p>
+        <div class="route"><ul class="ports">
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg>Galveston, Texas</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg>Cozumel, Mexico</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14.5s4.5-4.2 4.5-7.7a4.5 4.5 0 10-9 0c0 3.5 4.5 7.7 4.5 7.7z"/><circle cx="8" cy="6.8" r="1.6"/></svg>Galveston, Texas</li>
+        </ul><img class="map" src="https://contents.odysol.com/content/Images/Itineraries/GLS_CZM_GLS.jpg" alt="Route map: Galveston to Cozumel and back" loading="lazy" onerror="this.style.display='none'"></div>
+        <p class="promo">$50 onboard credit per couple when you book with us, plus Royal Caribbean's Cyber Bonus onboard credit on every rate shown (up to $25 inside or oceanview, $50 balcony, $100 suite) when booked and deposited by December 1.</p>
+        <p class="trade">The honest trade: one night shorter and one port instead of two, yet it costs more per person than the five-night January 9 sailing on the same ship. Its case is the Thursday-to-Monday timing. All rates shown are non-refundable deposit fares; on the inside, oceanview, balcony and suite rates Royal Caribbean assigns your stateroom's location, while the Sunset, Spacious and Junior Suite rates let you choose it.</p>
+      </div>
+      <div class="card-rates">
+        <table>
+          <tr><td>Inside</td><td class="amt" data-rate="378.76">Est. $379</td></tr>
+          <tr><td>Oceanview</td><td class="amt" data-rate="478.76">Est. $479</td></tr>
+          <tr><td>Balcony</td><td class="amt" data-rate="678.76">Est. $679</td></tr>
+          <tr><td>Sunset Ocean View Stateroom with Balcony</td><td class="amt" data-rate="799.26">Est. $799</td></tr>
+          <tr><td>Spacious Ocean View Stateroom with Balcony</td><td class="amt" data-rate="808.76">Est. $809</td></tr>
+          <tr><td>Suite</td><td class="amt" data-rate="1500.76">Est. $1,501</td></tr>
+          <tr><td>Junior Suite</td><td class="amt" data-rate="1650.26">Est. $1,650</td></tr>
+        </table>
+        <p class="pp">Per person · double occupancy</p>
+        <p class="confirm">Taxes and fees included. Final pricing confirmed by Christina before booking.</p>
+      </div>
+    </article>
+    </details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Before you decide</h2>
+      <p class="sub">Sale timing, why these sailings are on Royal Caribbean, and what else is out there.</p>
+    </div>
+    <div class="know">
+      <h4>Cyber Monday and sale timing</h4>
+      <p>Royal Caribbean's Cyber Bonus onboard credit applies to bookings made and deposited by December 1, which covers Cyber Monday on November 30. Cruise lines often swap offers around that weekend and again once it ends, so a different sale may replace this one. It could be better or worse for your sailing; nobody outside the cruise line knows in advance.</p>
+      <h4>Waiting has a cost this close in</h4>
+      <p>These sailings leave in five to seven weeks, and staterooms are selling down. There is no assurance that today's rates, or the room types shown, will still be available later. One inside rate on this page rose by $70 per person during the afternoon I was preparing it. If a rate and date look right to you, the safer move is to hold it.</p>
+      <h4>Why we suggest Royal Caribbean here</h4>
+      <p>When you book Royal Caribbean with us, we can add $50 in onboard credit per couple on most fares, and this week it combines with Royal Caribbean's own Cyber Bonus on qualifying fares. Liberty of the Seas also has four departures inside your travel window, so you have real choice on dates. Carnival sails from Galveston as well, and I'm glad to price it if you'd like to compare.</p>
+      <h4>If you'd like more nights</h4>
+      <p>You asked for around five nights, so the shorter sailings are what you see here. Longer cruises are available on MSC, Norwegian and Royal Caribbean too. Say the word and I'll pull those for the same dates.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Reading these rates</h2>
+      <p class="sub">A few things worth knowing before a first cruise.</p>
+    </div>
+    <div class="know">
+      <h4>What the rate covers</h4>
+      <p>Each rate is the cruise fare for one person sharing a stateroom with one other adult, with taxes, fees and port expenses already included. Daily gratuities, drinks beyond the basics, specialty restaurants, shore excursions and travel insurance are separate.</p>
+      <h4>Why rates this close in move</h4>
+      <p>These were pulled on November 27, 2026. Cruise lines reprice by the day as staterooms sell, in both directions. I confirm the exact rate with you before anything is booked.</p>
+      <h4>Onboard credit</h4>
+      <p>Onboard credit is money on your shipboard account to spend during the cruise. It has no cash value and expires at the end of the sailing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="block band">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Which one are you leaning toward?</h2>
+      <p class="sub">Tell me the sailing and the room type, or tell me what's missing.</p>
+    </div>
+    <form id="tripForm" class="form-box">
+      <input type="hidden" name="access_key" value="7b40d437-1004-48e2-9031-171a8b0ef4f1">
+      <input type="hidden" name="subject" value="New Inquiry — Galveston Cruise Comparison Response">
+      <input type="hidden" name="from_name" value="Galveston Cruise Inquiry — PMTP Comparison Form">
+      <input type="hidden" name="redirect" value="false">
+      <label for="f_name">Name</label>
+      <input id="f_name" type="text" name="Name" required>
+      <label for="f_email">Email</label>
+      <input id="f_email" type="email" name="Email" required>
+      <label for="f_phone">Phone</label>
+      <input id="f_phone" type="tel" name="Phone">
+      <label for="f_thoughts">Which one are you leaning toward?</label>
+      <textarea id="f_thoughts" name="Thoughts" placeholder="Sailing date, ship, room type, or any questions"></textarea>
+      <button type="submit">Send my thoughts</button>
+    </form>
+    <div id="thanksMsg">
+      <h3>Thank you</h3>
+      <p>Your note is on its way to Christina. She'll confirm current rates and come back to you shortly.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">Point Me to Paradise Travel</div>
+    <div class="who">Christina Garcia</div>
+    <div class="contact">Owner &amp; travel advisor · (281) 229-0862 · <a id="emailLink" href="#"></a></div>
+    <p class="disclosure">Individual hotels, transfers, and tours in your quote are priced at publicly available rates — and in many cases lower than what you'd find on your own. You don't have to worry about overpaying for a piece of your trip. What you're paying for is the rest: the right rooms at the right property, operators we've used for years, the trip app, and a human who answers when something doesn't go to plan.</p>
+    <p class="fine">Rates are estimates per person at double occupancy, subject to availability and change until booked. Promotions are set by the cruise line, may not combine with every fare, and can be withdrawn without notice.</p>
+  </div>
+</footer>
+
+<script>
+var addr = 'Christina' + '@' + 'PointMeToParadise.com';
+document.getElementById('emailLink').href = 'mailto:' + addr;
+document.getElementById('emailLink').textContent = addr;
+
+document.getElementById('tripForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  var form = e.target;
+  var data = new FormData(form);
+  fetch('https://api.web3forms.com/submit', { method: 'POST', body: data })
+  .then(function(res) { return res.json(); })
+  .then(function(json) {
+    if (json.success) {
+      form.style.display = 'none';
+      document.getElementById('thanksMsg').classList.add('show');
+    } else {
+      alert('Something went wrong. Please email Christina directly or text (281) 229-0862.');
+    }
+  })
+  .catch(function() {
+    alert('Something went wrong. Please email Christina directly or text (281) 229-0862.');
+  });
+});
+</script>
+
+<script id="pmtp-quote-beacon">
+(function(){
+  var C = {"url":"https://pmtp.eliteparadiseplanners.com/api/quote-response","agent":"Christina Garcia","file":"first-cruise-galveston-2027-2adc.html"};
+  function send(obj){
+    try{
+      if(!obj || typeof obj !== 'object') return;
+      var body = JSON.stringify({ agent:C.agent, file:C.file, payload:obj, kind:'approval' });
+      if(body.length > 20000) return;
+      fetch(C.url, { method:'POST', headers:{'Content-Type':'application/json'}, body:body, keepalive:true, mode:'cors' }).catch(function(){});
+    }catch(e){}
+  }
+  // 1. the page fetches Web3Forms
+  var _fetch = window.fetch;
+  if (typeof _fetch === 'function'){
+    window.fetch = function(input, init){
+      try{
+        var u = (typeof input === 'string') ? input : (input && input.url) || '';
+        if (u.indexOf('web3forms.com') > -1 && init && init.body){
+          var b = init.body;
+          if (typeof b === 'string'){ try{ send(JSON.parse(b)); }catch(e){} }
+          else if (typeof FormData !== 'undefined' && b instanceof FormData){
+            var o = {}; b.forEach(function(v,k){ if(typeof v === 'string') o[k]=v; }); send(o);
+          }
+        }
+      }catch(e){}
+      return _fetch.apply(this, arguments);
+    };
+  }
+  // 2. the page submits a real form straight to Web3Forms
+  document.addEventListener('submit', function(ev){
+    try{
+      var f = ev.target;
+      if(!f || String(f.action||'').indexOf('web3forms.com') < 0) return;
+      var o = {}; new FormData(f).forEach(function(v,k){ if(typeof v === 'string') o[k]=v; }); send(o);
+    }catch(e){}
+  }, true);
+})();
+</script>
+</body>
+</html>
