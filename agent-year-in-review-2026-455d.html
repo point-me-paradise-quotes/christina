@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--PMTP_FRESH--><meta name="pmtp-build" content="mx89yjb2a60cyn"><script>(function(){var V="mx89yjb2a60cyn",N="pmtp-"+"build",last=0;var RX=new RegExp("<meta name=\""+N+"\" content=\"([^\"]+)\"");function read(r){if(!r.ok)return"";if(!r.body||!r.body.getReader||!window.TextDecoder)return r.text();var rd=r.body.getReader(),dec=new TextDecoder(),buf="";function pump(){return rd.read().then(function(x){if(x.done)return buf;buf+=dec.decode(x.value,{stream:true});if(RX.test(buf)||buf.length>65536){try{rd.cancel()}catch(e){}return buf}return pump()})}return pump()}function go(v){var q=new URLSearchParams(location.search),t=q.get("pv")===v?(+q.get("pt")||1):0;if(t>=3)return;q.set("pv",v);q.set("pt",String(t+1));location.replace(location.pathname+"?"+q.toString()+location.hash)}function check(){var n=Date.now();if(n-last<60000||!window.fetch)return;last=n;fetch(location.pathname+"?pmtpcheck="+n,{cache:"no-store"}).then(read).then(function(t){var m=RX.exec(t||"");if(m&&m[1]!==V)go(m[1])}).catch(function(){})}if(document.readyState==="complete")setTimeout(check,1500);else addEventListener("load",function(){setTimeout(check,1500)});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")check()});})();</script><!--/PMTP_FRESH-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your 2026 Year in Review · Point Me to Paradise Travel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --aqua-pale: #C4E4E1;
+  --aqua-mist: #EAF3F2;
+  --aqua: #75AFB1;
+  --aqua-dark: #4F8A8C;
+  --sand: #ECE7DC;
+  --sand-light: #F4F1E9;
+  --gold-whisper: #D6C8A8;
+  --white: #FFFFFF;
+  --paper: #FBFDFD;
+  --ink: #2B2420;
+  --ink-soft: #6B6359;
+  --line: #E5E9E8;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 500; margin: 0; }
+a { color: var(--aqua-dark); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+/* Hero */
+.hero {
+  background: linear-gradient(180deg, var(--aqua-mist) 0%, var(--paper) 100%);
+  padding: 88px 24px 64px;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+.kicker {
+  font-size: 12px; font-weight: 600; letter-spacing: 0.26em;
+  text-transform: uppercase; color: var(--aqua-dark);
+}
+.hero h1 { font-size: clamp(36px, 6vw, 58px); line-height: 1.12; margin: 18px 0 0; }
+.hair { width: 60px; height: 1px; background: var(--gold-whisper); margin: 26px auto; }
+.hero .tag {
+  font-family: 'Cormorant Garamond', serif; font-style: italic;
+  font-size: clamp(19px, 2.2vw, 24px); color: var(--ink-soft);
+  max-width: 600px; margin: 0 auto;
+}
+.hero .sig {
+  font-family: 'Cormorant Garamond', serif; font-style: italic;
+  font-size: 16px; color: var(--ink-soft); margin-top: 18px;
+}
+
+/* Section nav */
+.nav {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--white); border-bottom: 1px solid var(--line);
+}
+.nav-inner {
+  max-width: 980px; margin: 0 auto; padding: 8px 16px;
+  display: flex; gap: 6px; overflow-x: auto; -webkit-overflow-scrolling: touch;
+  align-items: center;
+}
+.nav a {
+  flex: 0 0 auto; text-decoration: none; color: var(--ink-soft);
+  font-size: 13px; font-weight: 500; padding: 8px 12px; border-radius: 999px;
+  border: 1px solid transparent; white-space: nowrap;
+}
+.nav a:hover { border-color: var(--aqua); color: var(--aqua-dark); }
+.nav a b { color: var(--aqua-dark); font-weight: 600; margin-right: 5px; }
+.saved {
+  flex: 0 0 auto; margin-left: auto; padding-left: 12px;
+  font-size: 12px; color: var(--ink-soft); white-space: nowrap;
+  display: flex; align-items: center; gap: 6px;
+}
+.saved svg { color: var(--aqua-dark); }
+
+/* Welcome */
+.welcome { padding: 56px 0 8px; }
+.welcome p { margin: 0 0 16px; }
+.steps { margin: 0 0 16px; padding-left: 22px; }
+.callout {
+  background: var(--sand-light); border-left: 3px solid var(--aqua-dark);
+  padding: 20px 24px; margin: 24px 0; font-size: 15px; line-height: 1.7;
+}
+.callout p { margin: 0 0 10px; }
+.callout p:last-child, .callout ul:last-child, .callout ol:last-child { margin-bottom: 0; }
+.callout ul, .callout ol { margin: 0 0 10px; padding-left: 20px; }
+
+/* Sections */
+section.sec { padding: 64px 0 56px; border-top: 1px solid var(--line); scroll-margin-top: 56px; }
+section.sec.band { background: var(--aqua-mist); }
+.sec-kicker {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--aqua-dark);
+}
+.sec h2 { font-size: clamp(28px, 4vw, 36px); margin: 10px 0 0; line-height: 1.2; }
+.sec .hair { margin: 18px 0; }
+.sub {
+  font-family: 'Cormorant Garamond', serif; font-style: italic;
+  font-size: 20px; color: var(--ink-soft); margin: 0 0 28px; line-height: 1.45;
+}
+.sec h3 { font-size: 21px; margin: 40px 0 6px; }
+.hint { font-size: 14px; color: var(--ink-soft); margin: 0 0 16px; }
+.sec p.body { margin: 0 0 18px; }
+
+.card {
+  background: var(--white); border: 1px solid var(--line); border-radius: 8px;
+  padding: 22px 22px 8px; margin: 0 0 20px;
+}
+
+/* Fields */
+.q { display: block; margin: 0 0 18px; }
+.q > span { display: block; font-weight: 500; font-size: 15px; margin-bottom: 7px; }
+input[type=text], input[type=email], textarea {
+  width: 100%; font-family: 'DM Sans', sans-serif; font-size: 16px; color: var(--ink);
+  background: var(--white); border: 1px solid var(--line); border-radius: 6px;
+  padding: 12px 14px; min-height: 48px; line-height: 1.5;
+  transition: border-color .15s, box-shadow .15s;
+}
+textarea { resize: vertical; overflow: hidden; display: block; }
+input:focus, textarea:focus {
+  outline: none; border-color: var(--aqua);
+  box-shadow: 0 0 0 3px rgba(117, 175, 177, 0.22);
+}
+::placeholder { color: #A9A39A; }
+
+/* Checkboxes */
+.checks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 16px; margin-bottom: 14px; }
+.chk {
+  display: flex; align-items: center; gap: 12px; min-height: 48px;
+  padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--white); cursor: pointer; font-size: 15px;
+}
+.chk input { width: 20px; height: 20px; accent-color: var(--aqua-dark); flex: 0 0 auto; margin: 0; }
+.chk:has(input:checked) { border-color: var(--aqua-dark); background: var(--aqua-mist); }
+.checks.one { grid-template-columns: 1fr; }
+
+/* Grids */
+.g-head, .g-row { display: grid; grid-template-columns: var(--tpl); gap: 10px; }
+.g-head {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--ink-soft); padding: 0 0 8px; border-bottom: 1px solid var(--gold-whisper);
+  margin-bottom: 12px;
+}
+.g-row { margin-bottom: 12px; align-items: start; }
+.g-label { font-size: 15px; font-weight: 500; padding-top: 10px; line-height: 1.4; }
+.g-label small { display: block; font-weight: 400; font-size: 13px; color: var(--ink-soft); margin-top: 2px; }
+.g-cell { display: block; }
+.g-cl { display: none; }
+.g-total { font-weight: 600; padding: 12px 14px; }
+.g-row.total { border-top: 1px solid var(--line); padding-top: 10px; }
+
+/* Calculations */
+.calc { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 0 0 20px; }
+.calc-box { background: var(--aqua-pale); border-radius: 8px; padding: 20px 22px; }
+.calc-box .k {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--aqua-dark);
+}
+.calc-box .v { font-family: 'Playfair Display', serif; font-size: 32px; margin: 6px 0 2px; }
+.calc-box .f { font-size: 13px; color: var(--ink-soft); }
+
+/* Reference table */
+.ref { width: 100%; border-collapse: collapse; font-size: 15px; margin: 0 0 20px; background: var(--white); border: 1px solid var(--line); }
+.ref th {
+  text-align: left; font-family: 'DM Sans', sans-serif; font-size: 11px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft);
+  padding: 12px 16px; border-bottom: 1px solid var(--gold-whisper);
+}
+.ref td { padding: 12px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.ref td:first-child { font-weight: 500; width: 40%; }
+.ref tr:last-child td { border-bottom: 0; }
+
+/* Tools */
+.tool {
+  display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: center;
+  padding: 16px 0; border-bottom: 1px solid var(--line);
+}
+.tool:last-child { border-bottom: 0; }
+.tool strong { display: block; font-weight: 600; }
+.tool small { font-size: 14px; color: var(--ink-soft); }
+.pills { display: flex; gap: 6px; }
+.pill { position: relative; cursor: pointer; }
+.pill input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.pill span {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 0 16px; border-radius: 999px;
+  border: 1px solid var(--aqua-dark); background: var(--white); color: var(--aqua-dark);
+  font-size: 14px; font-weight: 500; white-space: nowrap;
+}
+.pill input:checked + span { background: var(--aqua-dark); color: var(--white); }
+.pill input:focus-visible + span { box-shadow: 0 0 0 3px rgba(117, 175, 177, 0.35); }
+
+/* Submit */
+.submit { background: var(--aqua-mist); border-top: 1px solid var(--line); padding: 64px 0; }
+.submit h2 { font-size: clamp(28px, 4vw, 36px); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.btn {
+  font-family: 'DM Sans', sans-serif; font-size: 16px; font-weight: 600;
+  min-height: 52px; padding: 0 28px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--aqua-dark); background: var(--aqua-dark); color: var(--white);
+}
+.btn.ghost { background: var(--white); color: var(--aqua-dark); }
+.btn.text { background: transparent; border-color: transparent; color: var(--ink-soft); font-weight: 500; padding: 0 12px; }
+.btn:disabled { opacity: .6; cursor: default; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 8px; }
+.err { color: #A24B3C; font-size: 15px; margin: 14px 0 0; display: none; }
+.err.show { display: block; }
+.thanks {
+  display: none; background: var(--white); border: 2px solid var(--aqua-dark);
+  border-radius: 8px; padding: 28px; margin-top: 8px;
+}
+.thanks.show { display: block; }
+.thanks h3 { font-size: 24px; margin-bottom: 8px; }
+
+/* Closing + footer */
+.closing { padding: 56px 0; text-align: center; }
+.closing p { max-width: 620px; margin: 0 auto 16px; }
+.closing .sign { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 22px; color: var(--ink-soft); }
+footer {
+  background: var(--sand-light); color: var(--ink); padding: 40px 24px;
+  text-align: center; font-size: 14px; border-top: 1px solid var(--line);
+}
+footer .brand { font-size: 12px; font-weight: 600; letter-spacing: 0.26em; text-transform: uppercase; color: var(--aqua-dark); margin-bottom: 10px; }
+footer .fine { font-size: 13px; color: var(--ink-soft); font-style: italic; margin-top: 14px; }
+
+@media (max-width: 767px) {
+  .hero { padding: 64px 20px 48px; }
+  section.sec { padding: 48px 0 40px; }
+  .checks, .calc, .two { grid-template-columns: 1fr; }
+  .g-head { display: none; }
+  .g-row {
+    grid-template-columns: 1fr; gap: 10px; background: var(--white);
+    border: 1px solid var(--line); border-radius: 8px; padding: 16px; margin-bottom: 14px;
+  }
+  .g-label { padding-top: 0; }
+  .g-cl {
+    display: block; font-size: 11px; font-weight: 600; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--ink-soft); margin-bottom: 5px;
+  }
+  .tool { grid-template-columns: 1fr; }
+  .pills .pill { flex: 1; }
+  .pill span { padding: 0 8px; }
+  .ref td:first-child { width: 42%; }
+  .saved span { display: none; }
+}
+
+@media print {
+  .nav, .actions, .err, .no-print { display: none !important; }
+  body { background: #fff; font-size: 12px; }
+  .hero { padding: 24px 0; }
+  section.sec { padding: 20px 0; break-inside: auto; }
+  section.sec.band, .submit { background: #fff; }
+  .g-row, .card, .calc-box, .chk { break-inside: avoid; }
+  input[type=text], input[type=email], textarea { min-height: 0; padding: 6px 8px; font-size: 12px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">Point Me to Paradise Travel · Agent Growth Series</div>
+  <h1>Your 2026 Year in Review</h1>
+  <div class="hair"></div>
+  <p class="tag">You built something this year. See it clearly, then choose what to build next.</p>
+  <p class="sig">An agent workbook from Christina and Tabitha</p>
+</header>
+
+<nav class="nav" aria-label="Workbook sections">
+  <div class="nav-inner" id="nav"></div>
+</nav>
+
+<main>
+  <div class="wrap welcome">
+    <p>Set aside about an hour, somewhere quiet, with a coffee and your booking records. There are no grades here and no wrong answers. If this is your first year, some boxes will be small or empty. That is exactly what a first year looks like, and it is the number you will be proud to beat next December.</p>
+    <ol class="steps">
+      <li>Start with your wins. Always.</li>
+      <li>Look at a few simple numbers.</li>
+      <li>Think about your clients, your niche, your learning and how people find you.</li>
+      <li>Finish with a one page plan for 2027.</li>
+    </ol>
+    <div class="callout">
+      <p><strong>What you will not find here:</strong> pages about software bills, accounting systems or overhead. The agency carries those so you can put your energy into clients and learning. Your review is about growth, not expenses.</p>
+      <p class="no-print"><strong>Your answers save as you type</strong> on this device and browser, so you can stop and come back. Skip anything that does not apply. When you finish, send it to us and keep a printed or PDF copy for yourself.</p>
+    </div>
+  </div>
+
+  <div id="sections"></div>
+
+  <div class="submit" id="send">
+    <div class="wrap">
+      <div class="sec-kicker">Last step</div>
+      <h2>Send it to us</h2>
+      <div class="hair" style="margin:18px 0"></div>
+      <p class="sub">We read every one before your 2027 planning conversation.</p>
+      <form id="reviewForm" novalidate>
+        <div class="two">
+          <label class="q"><span>Your name</span><input type="text" id="agentName" data-k="agentName" autocomplete="name" required></label>
+          <label class="q"><span>Your email</span><input type="email" id="agentEmail" data-k="agentEmail" autocomplete="email" required></label>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn" id="sendBtn">Send my year in review</button>
+          <button type="button" class="btn ghost" id="printBtn">Print or save a PDF copy</button>
+          <button type="button" class="btn text" id="clearBtn">Clear my answers</button>
+        </div>
+        <p class="err" id="err"></p>
+      </form>
+      <div class="thanks" id="thanksMsg">
+        <h3>Received. Thank you.</h3>
+        <p style="margin:0">Your review is on its way to Christina and Tabitha. Your answers are still on this page, so print or save a PDF copy now and bring it to your 2027 planning conversation.</p>
+        <div class="actions" style="margin-top:16px"><button type="button" class="btn ghost" id="printBtn2">Print or save a PDF copy</button></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap closing">
+    <h3 style="font-size:26px;margin-bottom:16px">One last thing</h3>
+    <p>Nobody starts this business knowing everything. The advisors you admire started with one booking, then another, and kept showing up. You are already doing that.</p>
+    <p>Bring this workbook to your 2027 planning conversation with us. We will go through your goals together, find the first step, and make sure you have what you need to take it.</p>
+    <p>We are proud of what you built this year, and we are glad you are on this team.</p>
+    <p class="sign">Christina and Tabitha</p>
+  </div>
+</main>
+
+<footer>
+  <div class="brand">Point Me to Paradise Travel</div>
+  <div>Questions while you work through this? <a id="emailLink" href="#"></a> · (281) 229-0862</div>
+  <div class="fine">This workbook is for your own planning and education. It is not legal, tax or financial advice.</div>
+</footer>
+
+<script>
+(function () {
+  var KEY = 'pmtp-year-in-review-2026';
+  var ACCESS_KEY = '7b40d437-1004-48e2-9031-171a8b0ef4f1';
+
+  var addr = 'Christina' + '@' + 'PointMeToParadise.com';
+  var el = document.getElementById('emailLink');
+  el.href = 'mailto:' + addr;
+  el.textContent = addr;
+
+  /* ---------- Workbook content ---------- */
+  var S = [
+    { id: 'wins', nav: 'Wins', title: 'Start with your wins',
+      sub: 'Before a single number, write down what went right.',
+      blocks: [
+        { t: 'p', html: 'Small wins count. A first booking, a client who said thank you, a supplier call you were nervous to make and made anyway.' },
+        { t: 'qa', items: [
+          'The booking I am proudest of',
+          'A client moment I will remember',
+          'Something I can do now that I could not do in January',
+          'A fear I pushed through',
+          'The kindest thing a client said to me',
+          'A destination or product I now know well',
+          'Someone on the team who helped me, and how'
+        ] },
+        { t: 'checks', label: 'Firsts worth celebrating', hint: 'Tick every one that happened in 2026.', items: [
+          'My first booking',
+          'My first commission payment',
+          'My first repeat client',
+          'My first referral',
+          'My first cruise booking',
+          'My first custom itinerary',
+          'My first group or multi family trip',
+          'My first supplier certification',
+          'My first time solving a problem for a client mid trip'
+        ] },
+        { t: 'qa', items: ['One sentence to finish: In 2026 I became the kind of advisor who...'] }
+      ] },
+
+    { id: 'numbers', nav: 'Numbers', title: 'Your numbers, kept simple',
+      sub: 'Five numbers tell you most of what you need.',
+      blocks: [
+        { t: 'p', html: 'Pull them from your dashboard and commission statements. If 2025 is blank because you were not here yet, leave it blank and smile.' },
+        { t: 'grid', id: 'n', num: true, firstCol: 'Number', tpl: '1.7fr 1fr 1fr 1fr',
+          cols: ['2025', '2026', '2027 goal'],
+          rowLabels: ['Trips booked', 'Total travel sold', 'Commission earned', 'Commission still to come', 'Serious inquiries'],
+          hints: ['Count every booking you made', 'Add up the value of those bookings', 'Your share, paid or still expected', 'Booked but not yet paid to you', 'People who were a real fit, booked or not'] },
+        { t: 'calc' },
+        { t: 'p', cls: 'callout', html: '<p><strong>Reading your numbers kindly</strong></p><ul><li>A low booking rate is not failure. It usually means a follow up habit to build, which is a skill, not a talent.</li><li>Average commission per trip shows which kind of trip is worth your time. Three thoughtful bookings can out earn ten small ones.</li><li>Commission still to come is real income on its way. Check that list with us so nothing gets missed.</li></ul>' },
+        { t: 'qa', label: 'Reflect', items: [
+          'Which type of trip earned me the most for the time I put in?',
+          'Where did inquiries go quiet, and what would I say differently now?',
+          'Am I earning more, or only working more?'
+        ] }
+      ] },
+
+    { id: 'clients', nav: 'Clients', title: 'Your clients',
+      sub: 'Your best 2027 clients are probably people you already know. This page finds them.',
+      blocks: [
+        { t: 'grid', label: 'My favorite clients this year', rows: 4, rowName: 'Client', tpl: '1fr 1fr 1.3fr 1.2fr',
+          cols: ['Client', 'What they booked', 'Why I loved working with them', 'Next trip idea for them'] },
+        { t: 'qa', items: ['Look across that table. What do those clients have in common? That pattern is the start of your ideal client.'] },
+        { t: 'grid', label: 'People to reconnect with in January', firstCol: 'Who', tpl: '1.5fr 1fr 1fr 1fr',
+          cols: ['Name', 'Why now', 'How I will reach out'],
+          rowLabels: [
+            'A client who traveled this year',
+            'Someone who inquired and did not book',
+            'A friend or relative who keeps saying they want to go somewhere',
+            'A client with a milestone coming: anniversary, graduation, retirement',
+            'Someone who would happily refer me if I asked'
+          ] },
+        { t: 'qa', label: 'Reflect', items: [
+          'Did I ask every happy client for a referral or a review?',
+          'Is every client and referral logged in my VIP Client and Referral Tracker?',
+          'Which client would I gladly clone?'
+        ] }
+      ] },
+
+    { id: 'niche', nav: 'Niche', title: 'Your niche and your suppliers',
+      sub: 'You do not need to know every supplier. You need to know three of them well enough that clients feel it.',
+      blocks: [
+        { t: 'qa', label: 'Where I stand on my niche', items: [
+          'What I sold most this year',
+          'What I enjoyed selling most',
+          'What I want to be known for by the end of 2027',
+          'One thing I will stop saying yes to'
+        ] },
+        { t: 'p', cls: 'hint', html: 'If those answers surprised you, revisit the Niche Navigator before you set goals.' },
+        { t: 'grid', label: 'My three supplier goals for 2027',
+          hint: 'Good examples: finish a cruise line certification, book a first river cruise, introduce myself to one business development manager, quote a first small group.',
+          rows: 3, rowName: 'Goal', tpl: '1fr 1.3fr 1.3fr 0.8fr', cols: ['Supplier', 'My goal', 'First step', 'By when'] },
+        { t: 'qa', label: 'Seeing it for yourself',
+          hint: 'Nothing sells a destination like having stood in it. You do not need a big travel budget to start.',
+          items: [
+            'One ship inspection, hotel site visit or local supplier event I could attend',
+            'One destination I want to experience firsthand, and a realistic year for it',
+            'One supplier rewards program I should be enrolled in'
+          ] },
+        { t: 'p', cls: 'callout', html: 'Ask us before you spend on a FAM or trade show. We can often point you to the ones that fit your niche and are worth the cost.' }
+      ] },
+
+    { id: 'learning', nav: 'Learning', title: 'Your learning',
+      sub: 'Training only counts when it changes how you sell or serve. Count what you used, not what you finished.',
+      blocks: [
+        { t: 'qa', label: 'Look back', items: [
+          'The training that changed how I work',
+          'Something I learned and have not used yet',
+          'A question clients ask that I still cannot answer with confidence'
+        ] },
+        { t: 'grid', label: 'Five decisions for your training list', firstCol: 'Decision', tpl: '1.3fr 1.7fr', cols: ['Mine'],
+          rowLabels: ['Keep', 'Finish', 'Let go', 'Use', 'Plan'],
+          hints: [
+            'Training that fits the business I am building',
+            'The one or two unfinished courses that still matter',
+            'The backlog I can release without guilt',
+            'One thing I learned that I will put in front of a client',
+            'Two or three trainings chosen for my 2027 goals'
+          ] },
+        { t: 'grid', label: 'My three learning priorities for 2027',
+          hint: 'Example: Hawaii island by island. Why: three clients asked this year and I guessed. What I will do: write a one page island comparison and send it to five past clients. By when: January 31.',
+          rows: 3, rowName: 'Priority', tpl: '1fr 1.3fr 1.3fr 0.8fr',
+          cols: ['Training', 'Why it matters to my business', 'What I will do with it', 'By when'] },
+        { t: 'p', cls: 'callout', html: 'Your Point Me to Paradise Agent Academy, the agents only training channel and the NET Rate Mastery Field Guide are already yours. Start there before paying for anything outside.' }
+      ] },
+
+    { id: 'found', nav: 'Getting found', title: 'Getting found',
+      sub: 'Busy is not the same as effective. This page shows which efforts brought you real people.',
+      blocks: [
+        { t: 'grid', id: 'src', num: true, total: true, label: 'Where my inquiries and bookings came from',
+          firstCol: 'Source', tpl: '2fr 1fr 1fr', cols: ['Inquiries', 'Bookings'],
+          rowLabels: ['Friends and family', 'Referrals from clients', 'Repeat clients', 'Social media', 'Email', 'Community, church, school, networking', 'Agency leads', 'Other'] },
+        { t: 'p', cls: 'hint', html: 'Not sure where someone came from? Ask them. "What made you reach out?" is one of the most useful questions in this business.' },
+        { t: 'checks', one: true, label: 'Could a stranger tell what I do?', hint: 'Tick each one that is true today.', items: [
+          'My profile says who I help and what kind of travel I plan',
+          'I share my own knowledge and opinions, not only supplier promotions',
+          'It is easy to contact me, and my links work',
+          'I reply to inquiries within one business day',
+          'I follow up at least twice before I let an inquiry go',
+          'I stay in touch with people who are not ready to book yet'
+        ] },
+        { t: 'qa', label: 'My one channel for 2027',
+          hint: 'Pick one place to show up consistently before adding a second. Consistency in one place beats a little of everything.',
+          items: [
+            'Who needs to hear from me?',
+            'Where will I show up?',
+            'What will I do every week, without fail?',
+            'How will I know it is working?',
+            'When will I review it?'
+          ] }
+      ] },
+
+    { id: 'partners', nav: 'Partnerships', title: 'Strategic partnerships',
+      sub: 'You do not have to find every client yourself.',
+      blocks: [
+        { t: 'p', html: 'One good partner, someone who already serves the people you want to serve, can send you more of the right clients than a year of posting. A strategic partner is a person or business whose clients need travel at the exact moment they are working together. You make each other look good, and nobody competes.' },
+        { t: 'table', label: 'Who makes a natural partner', head: ['If you love planning', 'Look for partners like'], rows: [
+          ['Honeymoons and destination weddings', 'Wedding planners, photographers, bridal shops, venues, jewelers'],
+          ['Family and multi generation trips', 'Family photographers, pediatric and dental offices, school and sports groups'],
+          ['Milestone and retirement travel', 'Financial advisors, estate planners, realtors, senior communities'],
+          ['Groups', 'Churches, alumni and civic clubs, choirs, hobby groups'],
+          ['Active and special interest travel', 'Dive shops, golf pros, yoga studios, wine shops, running clubs'],
+          ['Incentive and company travel', 'Small business owners, sales managers, HR contacts']
+        ] },
+        { t: 'grid', label: 'You already know someone',
+          hint: 'Before looking for strangers, list the people in your life who own a business, lead a group or serve your ideal client.',
+          rows: 4, rowName: 'Partner', tpl: '1fr 1fr 1.2fr 1fr',
+          cols: ['Person or business', 'Who they serve', 'What I could offer them', 'My first step'] },
+        { t: 'p', cls: 'callout', html: '<p><strong>What to offer, so it is never just an ask</strong></p><ul><li>A short travel tip sheet their clients will find useful, with their name on it beside yours</li><li>A talk or question and answer session for their group</li><li>A shared event, such as a honeymoon night at a bridal shop</li><li>Referrals back to them, every time it fits</li></ul>' },
+        { t: 'p', cls: 'callout', html: '<p><strong>How to start the conversation</strong></p><ol><li>Lead with their clients, not your business. "I plan honeymoons, and your couples are probably asking you about them."</li><li>Offer one small, easy thing first.</li><li>Do what you said you would, quickly.</li><li>Thank them every time they send someone, and tell them how the trip went.</li></ol>' },
+        { t: 'qa', label: 'Reflect', items: [
+          'Who already sends me clients without being asked? Have I thanked them?',
+          'Which one partnership would change my year?',
+          'What am I waiting for before I reach out?'
+        ] },
+        { t: 'p', cls: 'callout', html: 'Nervous about the first conversation? Most are. Bring us the name and we will help you plan what to say. Talk with us too before you promise a referral fee or sign anything, so the partnership is set up the right way from the start.' }
+      ] },
+
+    { id: 'toolkit', nav: 'Toolkit', title: 'Your toolkit',
+      sub: 'These are already built for you, so the only question is whether you are using them.',
+      blocks: [
+        { t: 'p', html: 'Most new advisors spend their first year paying for software and guessing which tools they need. You do not have to.' },
+        { t: 'tools', items: [
+          ['Your personal Launchboard', 'Your own links and resources in one place'],
+          ['Supplier Directory', 'Who to call and how to book with each supplier'],
+          ['Agent Academy', 'Step by step training at your own pace'],
+          ['Niche Navigator', 'Helps you choose and sharpen your specialty'],
+          ['VIP Client and Referral Tracker', 'Keeps your best clients and referrals from slipping away'],
+          ['Expert Advisor Prompt Studio', 'Ready made prompts for research and client writing'],
+          ['Solei', 'Quick answers when you are stuck'],
+          ['Agents only training channel', 'Recorded walkthroughs to watch again']
+        ] },
+        { t: 'qa', label: 'Reflect', items: [
+          'Which tool saved me the most time this year?',
+          'Which one have I not opened that could help me most?',
+          'What do I keep doing by hand that a tool could do for me?',
+          'What would I like the agency to build or teach next?'
+        ] },
+        { t: 'p', cls: 'callout', html: 'Before you pay for any app or subscription, ask us first. There is a good chance we already have it.' }
+      ] },
+
+    { id: 'plan', nav: '2027 plan', title: 'My 2027 one page plan',
+      sub: 'Everything above comes down to this page. Three goals are enough.',
+      blocks: [
+        { t: 'qa', items: ['My word for 2027', 'Why I am doing this work'] },
+        { t: 'grid', label: 'My three goals',
+          hint: 'A goal you can measure sounds like this: book eight trips, earn two referrals each quarter, finish one cruise line certification by March.',
+          firstCol: 'Check in', tpl: '0.7fr 1.3fr 1.2fr 1.2fr',
+          cols: ['Goal', 'First step this month', 'How I will measure it'],
+          rowLabels: ['March 31', 'June 30', 'September 30'], hints: ['Goal 1', 'Goal 2', 'Goal 3'] },
+        { t: 'grid', label: 'The pieces I chose along the way', firstCol: 'From', tpl: '1.3fr 1.7fr', cols: ['My choice'],
+          rowLabels: [
+            'Numbers: my commission goal',
+            'Clients: the first three people I will contact in January',
+            'Niche: what I want to be known for',
+            'Suppliers: my priority relationship',
+            'Learning: my first training',
+            'Getting found: my one channel',
+            'Partnerships: the first partner I will approach'
+          ] },
+        { t: 'qa', items: ['One thing I will stop doing', 'One way the agency can support me'] }
+      ] }
+  ];
+
+  /* ---------- Rendering ---------- */
+  function txt(k, num) {
+    return num
+      ? '<input type="text" inputmode="decimal" id="' + k + '" data-k="' + k + '">'
+      : '<textarea rows="1" id="' + k + '" data-k="' + k + '"></textarea>';
+  }
+  function heading(b) {
+    return (b.label ? '<h3>' + b.label + '</h3>' : '') + (b.hint ? '<p class="hint">' + b.hint + '</p>' : '');
+  }
+  function renderBlock(b, bid) {
+    var h = '', i, c;
+    if (b.t === 'p') {
+      var cls = b.cls || 'body';
+      return cls === 'callout' ? '<div class="callout">' + b.html + '</div>' : '<p class="' + cls + '">' + b.html + '</p>';
+    }
+    if (b.t === 'qa') {
+      h = heading(b);
+      for (i = 0; i < b.items.length; i++) {
+        h += '<label class="q"><span>' + b.items[i] + '</span><textarea rows="2" id="' + bid + '_' + i + '" data-k="' + bid + '_' + i + '"></textarea></label>';
+      }
+      return h;
+    }
+    if (b.t === 'checks') {
+      h = heading(b) + '<div class="checks' + (b.one ? ' one' : '') + '">';
+      for (i = 0; i < b.items.length; i++) {
+        h += '<label class="chk"><input type="checkbox" id="' + bid + '_' + i + '" data-k="' + bid + '_' + i + '"><span>' + b.items[i] + '</span></label>';
+      }
+      return h + '</div>';
+    }
+    if (b.t === 'grid') {
+      var n = b.rowLabels ? b.rowLabels.length : b.rows;
+      h = heading(b) + '<div class="g-head" style="--tpl:' + b.tpl + '">';
+      if (b.firstCol) h += '<span>' + b.firstCol + '</span>';
+      for (c = 0; c < b.cols.length; c++) h += '<span>' + b.cols[c] + '</span>';
+      h += '</div>';
+      for (i = 0; i < n; i++) {
+        h += '<div class="g-row" style="--tpl:' + b.tpl + '">';
+        if (b.rowLabels) {
+          h += '<div class="g-label">' + b.rowLabels[i] + (b.hints ? '<small>' + b.hints[i] + '</small>' : '') + '</div>';
+        }
+        for (c = 0; c < b.cols.length; c++) {
+          h += '<label class="g-cell"><span class="g-cl">' + b.cols[c] + '</span>' + txt(bid + '_' + i + '_' + c, b.num) + '</label>';
+        }
+        h += '</div>';
+      }
+      if (b.total) {
+        h += '<div class="g-row total" style="--tpl:' + b.tpl + '"><div class="g-label">Total</div>';
+        for (c = 0; c < b.cols.length; c++) {
+          h += '<div class="g-cell"><span class="g-cl">' + b.cols[c] + '</span><div class="g-total" id="' + bid + '_total_' + c + '">0</div></div>';
+        }
+        h += '</div>';
+      }
+      return h;
+    }
+    if (b.t === 'calc') {
+      return '<h3>Two quick calculations</h3><p class="hint">These fill in on their own from your 2026 column.</p>' +
+        '<div class="calc">' +
+        '<div class="calc-box"><div class="k">Booking rate</div><div class="v" id="calcRate">&ndash;</div><div class="f">Trips booked &divide; serious inquiries &times; 100</div></div>' +
+        '<div class="calc-box"><div class="k">Average commission per trip</div><div class="v" id="calcAvg">&ndash;</div><div class="f">Commission earned &divide; trips booked</div></div>' +
+        '</div>';
+    }
+    if (b.t === 'table') {
+      h = heading(b) + '<table class="ref"><thead><tr><th>' + b.head[0] + '</th><th>' + b.head[1] + '</th></tr></thead><tbody>';
+      for (i = 0; i < b.rows.length; i++) h += '<tr><td>' + b.rows[i][0] + '</td><td>' + b.rows[i][1] + '</td></tr>';
+      return h + '</tbody></table>';
+    }
+    if (b.t === 'tools') {
+      var opts = ['Often', 'Sometimes', 'Not yet'];
+      h = '<div class="card" style="padding:6px 22px">';
+      for (i = 0; i < b.items.length; i++) {
+        h += '<div class="tool"><div><strong>' + b.items[i][0] + '</strong><small>' + b.items[i][1] + '</small></div><div class="pills">';
+        for (c = 0; c < opts.length; c++) {
+          h += '<label class="pill"><input type="radio" name="' + bid + '_' + i + '" value="' + opts[c] + '"><span>' + opts[c] + '</span></label>';
+        }
+        h += '</div></div>';
+      }
+      return h + '</div>';
+    }
+    return '';
+  }
+
+  var navHtml = '', secHtml = '';
+  S.forEach(function (s, si) {
+    navHtml += '<a href="#' + s.id + '"><b>' + (si + 1) + '</b>' + s.nav + '</a>';
+    secHtml += '<section class="sec' + (si % 2 ? ' band' : '') + '" id="' + s.id + '"><div class="wrap">' +
+      '<div class="sec-kicker">Section ' + (si + 1) + ' of ' + S.length + '</div>' +
+      '<h2>' + s.title + '</h2><div class="hair"></div><p class="sub">' + s.sub + '</p>';
+    s.blocks.forEach(function (b, bi) {
+      b._id = b.id || (s.id + '_b' + bi);
+      secHtml += renderBlock(b, b._id);
+    });
+    secHtml += '</div></section>';
+  });
+  navHtml += '<a href="#send"><b>&rarr;</b>Send</a>' +
+    '<div class="saved" id="saved" aria-live="polite"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg><span id="savedTxt">Saves as you type</span></div>';
+  document.getElementById('nav').innerHTML = navHtml;
+  document.getElementById('sections').innerHTML = secHtml;
+
+  /* ---------- Helpers ---------- */
+  function all(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
+  function val(k) { var e = document.getElementById(k); return e ? e.value.trim() : ''; }
+  function num(k) {
+    var v = parseFloat(val(k).replace(/[^0-9.\-]/g, ''));
+    return isNaN(v) ? null : v;
+  }
+  function grow(t) { t.style.height = 'auto'; t.style.height = (t.scrollHeight + 2) + 'px'; }
+  function money(n) { return '$' + n.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 }); }
+
+  function recalc() {
+    var trips = num('n_0_1'), comm = num('n_2_1'), inq = num('n_4_1');
+    document.getElementById('calcRate').textContent = (trips !== null && inq) ? Math.round(trips / inq * 100) + '%' : '–';
+    document.getElementById('calcAvg').textContent = (comm !== null && trips) ? money(comm / trips) : '–';
+    for (var c = 0; c < 2; c++) {
+      var sum = 0;
+      for (var r = 0; r < 8; r++) { var v = num('src_' + r + '_' + c); if (v !== null) sum += v; }
+      document.getElementById('src_total_' + c).textContent = sum;
+    }
+  }
+
+  /* ---------- Save and restore ---------- */
+  var saveTimer;
+  function save() {
+    var d = {};
+    all('[data-k]').forEach(function (e) { d[e.dataset.k] = e.type === 'checkbox' ? e.checked : e.value; });
+    all('input[type=radio]:checked').forEach(function (e) { d['r:' + e.name] = e.value; });
+    try {
+      localStorage.setItem(KEY, JSON.stringify(d));
+      document.getElementById('savedTxt').textContent = 'Saved on this device';
+    } catch (err) {
+      document.getElementById('savedTxt').textContent = 'Not saving on this browser';
+    }
+  }
+  function load() {
+    var d;
+    try { d = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (err) { d = null; }
+    if (!d) return;
+    Object.keys(d).forEach(function (k) {
+      if (k.indexOf('r:') === 0) {
+        all('input[type=radio]').forEach(function (r) { if (r.name === k.slice(2) && r.value === d[k]) r.checked = true; });
+        return;
+      }
+      var e = document.getElementById(k);
+      if (!e) return;
+      if (e.type === 'checkbox') e.checked = !!d[k]; else e.value = d[k];
+    });
+  }
+  load();
+  all('textarea').forEach(grow);
+  recalc();
+
+  document.addEventListener('input', function (e) {
+    if (e.target.tagName === 'TEXTAREA') grow(e.target);
+    recalc();
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(save, 400);
+  });
+  document.addEventListener('change', function () { clearTimeout(saveTimer); saveTimer = setTimeout(save, 100); });
+  window.addEventListener('resize', function () { all('textarea').forEach(grow); });
+
+  /* ---------- Build the email summary ---------- */
+  function summarize(s) {
+    var out = [];
+    s.blocks.forEach(function (b) {
+      var id = b._id, lines = [], i, c, v;
+      if (b.t === 'qa') {
+        for (i = 0; i < b.items.length; i++) { v = val(id + '_' + i); if (v) lines.push(b.items[i] + '\n   ' + v); }
+      } else if (b.t === 'checks') {
+        for (i = 0; i < b.items.length; i++) { if (document.getElementById(id + '_' + i).checked) lines.push('[x] ' + b.items[i]); }
+      } else if (b.t === 'grid') {
+        var n = b.rowLabels ? b.rowLabels.length : b.rows;
+        for (i = 0; i < n; i++) {
+          var cells = [];
+          for (c = 0; c < b.cols.length; c++) { v = val(id + '_' + i + '_' + c); if (v) cells.push(b.cols[c] + ': ' + v); }
+          if (cells.length) lines.push((b.rowLabels ? b.rowLabels[i] : (b.rowName || 'Row') + ' ' + (i + 1)) + '\n   ' + cells.join('\n   '));
+        }
+        if (b.total && lines.length) {
+          lines.push('Total\n   ' + b.cols.map(function (col, ci) { return col + ': ' + document.getElementById(id + '_total_' + ci).textContent; }).join('\n   '));
+        }
+      } else if (b.t === 'calc') {
+        var r = document.getElementById('calcRate').textContent, a = document.getElementById('calcAvg').textContent;
+        if (r !== '–') lines.push('Booking rate (2026): ' + r);
+        if (a !== '–') lines.push('Average commission per trip (2026): ' + a);
+      } else if (b.t === 'tools') {
+        for (i = 0; i < b.items.length; i++) {
+          var chk = document.querySelector('input[name="' + id + '_' + i + '"]:checked');
+          if (chk) lines.push(b.items[i][0] + ': ' + chk.value);
+        }
+      }
+      if (lines.length) out.push((b.label ? b.label.toUpperCase() + '\n' : '') + lines.join('\n'));
+    });
+    return out.join('\n\n');
+  }
+
+  /* ---------- Submit ---------- */
+  var form = document.getElementById('reviewForm');
+  var errBox = document.getElementById('err');
+  function showErr(m) { errBox.textContent = m; errBox.classList.add('show'); }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    errBox.classList.remove('show');
+    var name = val('agentName'), email = val('agentEmail');
+    if (!name) { showErr('Please add your name so we know whose review this is.'); document.getElementById('agentName').focus(); return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { showErr('Please add a valid email address.'); document.getElementById('agentEmail').focus(); return; }
+
+    var data = new FormData();
+    data.append('access_key', ACCESS_KEY);
+    data.append('subject', name + ' — 2026 Agent Year in Review Response');
+    data.append('from_name', name + ' — PMTP Agent Year in Review');
+    data.append('redirect', 'false');
+    data.append('Name', name);
+    data.append('Email', email);
+    var filled = 0;
+    S.forEach(function (s, si) {
+      var t = summarize(s);
+      if (t) { filled++; data.append((si + 1) + '. ' + s.title, t); }
+    });
+    if (!filled) { showErr('Nothing is filled in yet. Add a few answers before sending.'); return; }
+
+    var btn = document.getElementById('sendBtn');
+    btn.disabled = true; btn.textContent = 'Sending...';
+    var fail = function () {
+      btn.disabled = false; btn.textContent = 'Send my year in review';
+      showErr('Something went wrong and your review did not send. Your answers are still saved here. Try again, or email Christina directly or text (281) 229-0862.');
+    };
+    fetch('https://api.web3forms.com/submit', { method: 'POST', body: data })
+      .then(function (res) { return res.json(); })
+      .then(function (json) {
+        if (json.success) {
+          form.style.display = 'none';
+          document.getElementById('thanksMsg').classList.add('show');
+        } else { fail(); }
+      })
+      .catch(fail);
+  });
+
+  /* ---------- Print and clear ---------- */
+  function doPrint() { all('textarea').forEach(grow); window.print(); }
+  document.getElementById('printBtn').addEventListener('click', doPrint);
+  document.getElementById('printBtn2').addEventListener('click', doPrint);
+
+  var clearBtn = document.getElementById('clearBtn'), armed = false, armTimer;
+  clearBtn.addEventListener('click', function () {
+    if (!armed) {
+      armed = true; clearBtn.textContent = 'Tap again to erase everything';
+      armTimer = setTimeout(function () { armed = false; clearBtn.textContent = 'Clear my answers'; }, 4000);
+      return;
+    }
+    clearTimeout(armTimer);
+    try { localStorage.removeItem(KEY); } catch (err) {}
+    window.location.reload();
+  });
+})();
+</script>
+
+<script id="pmtp-quote-beacon">
+(function(){
+  var C = {"url":"https://pmtp.eliteparadiseplanners.com/api/quote-response","agent":"Christina Garcia","file":"agent-year-in-review-2026-455d.html"};
+  function send(obj){
+    try{
+      if(!obj || typeof obj !== 'object') return;
+      var body = JSON.stringify({ agent:C.agent, file:C.file, payload:obj, kind:'approval' });
+      if(body.length > 20000) return;
+      fetch(C.url, { method:'POST', headers:{'Content-Type':'application/json'}, body:body, keepalive:true, mode:'cors' }).catch(function(){});
+    }catch(e){}
+  }
+  // 1. the page fetches Web3Forms
+  var _fetch = window.fetch;
+  if (typeof _fetch === 'function'){
+    window.fetch = function(input, init){
+      try{
+        var u = (typeof input === 'string') ? input : (input && input.url) || '';
+        if (u.indexOf('web3forms.com') > -1 && init && init.body){
+          var b = init.body;
+          if (typeof b === 'string'){ try{ send(JSON.parse(b)); }catch(e){} }
+          else if (typeof FormData !== 'undefined' && b instanceof FormData){
+            var o = {}; b.forEach(function(v,k){ if(typeof v === 'string') o[k]=v; }); send(o);
+          }
+        }
+      }catch(e){}
+      return _fetch.apply(this, arguments);
+    };
+  }
+  // 2. the page submits a real form straight to Web3Forms
+  document.addEventListener('submit', function(ev){
+    try{
+      var f = ev.target;
+      if(!f || String(f.action||'').indexOf('web3forms.com') < 0) return;
+      var o = {}; new FormData(f).forEach(function(v,k){ if(typeof v === 'string') o[k]=v; }); send(o);
+    }catch(e){}
+  }, true);
+})();
+</script>
+</body>
+</html>
