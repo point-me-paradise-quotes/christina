@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--PMTP_FRESH--><meta name="pmtp-build" content="mxccfwmdrc5r6v"><script>(function(){var V="mxccfwmdrc5r6v",N="pmtp-"+"build",last=0;var RX=new RegExp("<meta name=\""+N+"\" content=\"([^\"]+)\"");function read(r){if(!r.ok)return"";if(!r.body||!r.body.getReader||!window.TextDecoder)return r.text();var rd=r.body.getReader(),dec=new TextDecoder(),buf="";function pump(){return rd.read().then(function(x){if(x.done)return buf;buf+=dec.decode(x.value,{stream:true});if(RX.test(buf)||buf.length>65536){try{rd.cancel()}catch(e){}return buf}return pump()})}return pump()}function go(v){var q=new URLSearchParams(location.search),t=q.get("pv")===v?(+q.get("pt")||1):0;if(t>=3)return;q.set("pv",v);q.set("pt",String(t+1));location.replace(location.pathname+"?"+q.toString()+location.hash)}function check(){var n=Date.now();if(n-last<60000||!window.fetch)return;last=n;fetch(location.pathname+"?pmtpcheck="+n,{cache:"no-store"}).then(read).then(function(t){var m=RX.exec(t||"");if(m&&m[1]!==V)go(m[1])}).catch(function(){})}if(document.readyState==="complete")setTimeout(check,1500);else addEventListener("load",function(){setTimeout(check,1500)});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")check()});})();</script><!--/PMTP_FRESH-->
+<meta name="googlebot" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="bingbot" content="noindex, nofollow, noarchive, noimageindex">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flight Benefits Companion Application</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --aqua-pale: #C4E4E1;
+  --aqua-mist: #EAF3F2;
+  --aqua: #75AFB1;
+  --aqua-dark: #4F8A8C;
+  --sand: #ECE7DC;
+  --sand-light: #F4F1E9;
+  --gold-whisper: #D6C8A8;
+  --white: #FFFFFF;
+  --paper: #FBFDFD;
+  --ink: #2B2420;
+  --ink-soft: #6B6359;
+  --line: #E5E9E8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.hero {
+  background: linear-gradient(180deg, var(--aqua-mist) 0%, var(--paper) 100%);
+  padding: 72px 24px 48px;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+.kicker {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--aqua-dark);
+}
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  font-size: clamp(32px, 5.5vw, 52px);
+  line-height: 1.15;
+  margin: 14px 0 0;
+}
+.hair {
+  width: 60px;
+  height: 1px;
+  background: var(--gold-whisper);
+  margin: 22px auto;
+}
+.tagline, .sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+.tagline { font-size: clamp(19px, 2.2vw, 23px); max-width: 620px; margin: 0 auto; }
+main { max-width: 760px; margin: 0 auto; padding: 40px 20px 72px; }
+.intro {
+  background: var(--sand-light);
+  border-left: 3px solid var(--aqua-dark);
+  padding: 22px 26px;
+  margin-bottom: 36px;
+  font-size: 15px;
+}
+.intro ul { margin: 10px 0; padding-left: 20px; }
+.intro p { margin: 0 0 8px; }
+.intro p:last-child { margin-bottom: 0; }
+section {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 30px 28px;
+  margin-bottom: 28px;
+}
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  font-size: 26px;
+  margin: 0;
+}
+.sub { font-size: 19px; margin: 6px 0 0; }
+.rule { height: 1px; background: var(--gold-whisper); margin: 18px 0 8px; }
+.q { margin-top: 24px; }
+.q > label, .q > .qlabel {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.num { color: var(--aqua-dark); font-weight: 600; margin-right: 4px; }
+input[type="text"], input[type="tel"], textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--aqua);
+  border-radius: 6px;
+  padding: 13px 14px;
+  min-height: 48px;
+}
+textarea { min-height: 96px; resize: vertical; }
+input:focus, textarea:focus {
+  outline: 2px solid var(--aqua-dark);
+  outline-offset: 1px;
+  background: var(--white);
+}
+.opts { display: grid; gap: 8px; }
+.opt {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 400;
+}
+.opt:has(input:checked) { background: var(--aqua-mist); border-color: var(--aqua-dark); }
+.opt input { width: 20px; height: 20px; accent-color: var(--aqua-dark); flex: none; margin: 0; }
+.rate {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 14px;
+  margin-top: 10px;
+}
+.rate .task { font-weight: 500; margin-bottom: 10px; }
+.rate .opts { grid-template-columns: repeat(3, 1fr); }
+.rate .opt { font-size: 14px; padding: 8px 10px; }
+.fields3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.fields3 label { display: block; font-weight: 500; margin-bottom: 8px; }
+button {
+  width: 100%;
+  min-height: 56px;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--white);
+  background: var(--aqua-dark);
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.6; cursor: default; }
+.note { font-size: 14px; color: var(--ink-soft); text-align: center; margin-top: 14px; }
+.err {
+  display: none;
+  background: var(--sand-light);
+  border-left: 3px solid var(--aqua-dark);
+  padding: 14px 18px;
+  margin-top: 16px;
+  font-size: 15px;
+}
+.err.show { display: block; }
+#thanksMsg {
+  display: none;
+  background: var(--aqua-pale);
+  border-radius: 8px;
+  padding: 48px 28px;
+  text-align: center;
+}
+#thanksMsg.show { display: block; }
+#thanksMsg h2 { font-size: 30px; }
+footer {
+  background: var(--sand-light);
+  color: var(--ink);
+  text-align: center;
+  padding: 32px 24px;
+  font-size: 14px;
+}
+@media (max-width: 767px) {
+  section { padding: 24px 18px; }
+  .fields3, .rate .opts { grid-template-columns: 1fr; }
+  .hero { padding: 56px 20px 40px; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">Family helper application</div>
+  <h1>Flight Benefits Companion Application</h1>
+  <div class="hair"></div>
+  <p class="tagline">One spot is open. It goes to the person who can give the most real, hands-on help with the kids.</p>
+</header>
+
+<main>
+  <div class="intro">
+    <p>This is a friendly questionnaire, not a test. Honest answers help more than impressive ones.</p>
+    <p>The household you would be helping, in Colorado:</p>
+    <ul>
+      <li>An infant</li>
+      <li>A 4-year-old</li>
+      <li>A 6-year-old, almost 7, who is autistic and needs a high level of support</li>
+      <li>An 11-year-old</li>
+    </ul>
+    <p>You would be traveling from Texas. A few sentences per question is plenty. Plan on about 20 minutes, and finish in one sitting, since the page does not save a draft.</p>
+  </div>
+
+  <form id="appForm" novalidate>
+    <input type="hidden" name="access_key" value="7b40d437-1004-48e2-9031-171a8b0ef4f1">
+    <input type="hidden" name="subject" id="subjectField" value="Flight Benefits Companion Application">
+    <input type="hidden" name="from_name" value="Flight Benefits Application Form">
+    <input type="hidden" name="redirect" value="false">
+    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+
+    <section>
+      <h2>About you</h2>
+      <p class="sub">So we know who is answering and where you would fly from.</p>
+      <div class="rule"></div>
+      <div class="q fields3">
+        <div><label for="fName">Your name</label><input type="text" id="fName" name="Name" required autocomplete="name"></div>
+        <div><label for="fPhone">Best phone number</label><input type="tel" id="fPhone" name="Phone" required autocomplete="tel"></div>
+        <div><label for="fCity">City you would fly from</label><input type="text" id="fCity" name="Flying_From" required></div>
+      </div>
+    </section>
+
+    <div id="sections"></div>
+
+    <button type="submit" id="submitBtn">Send my application</button>
+    <div class="err" id="errMsg"></div>
+    <p class="note">Your answers go only to the family. Nothing is posted or shared.</p>
+  </form>
+
+  <div id="thanksMsg">
+    <h2>Thank you</h2>
+    <p class="sub">Your answers are on their way. You will hear back once everyone has had a chance to respond.</p>
+  </div>
+</main>
+
+<footer>Flight Benefits Companion Application &middot; Thank you for being willing to help.</footer>
+
+<script>
+// Question types: t = long text, r = pick one, c = pick any, m = rating grid
+var SECTIONS = [
+  { key: 'Time', title: 'Your time and availability',
+    sub: 'How often you can realistically come, and for how long, matters more than anything else on this form.',
+    qs: [
+      ['t', 'Normal_Week', 'What does a normal week look like for you: work, school, your own family, other commitments?'],
+      ['r', 'Visit_Frequency', 'How often could you realistically come to Colorado?',
+        ['Once a month or more', 'Every 2 to 3 months', 'A few times a year', 'Only for emergencies or special occasions']],
+      ['r', 'Visit_Length', 'How long could you stay on a typical visit?',
+        ['A weekend', '4 to 7 days', '1 to 2 weeks', 'Longer if needed']],
+      ['t', 'Best_and_Blocked_Times', 'Which times of year are easiest for you to travel? Which are off limits?'],
+      ['t', 'Notice_Needed', 'How much notice do you need? Could you come within a few days if someone is sick or care falls through?'],
+      ['t', 'Changes_Ahead', 'Is there anything coming up next year (a job change, a move, a health matter, a new baby) that could change your availability?']
+    ]},
+  { key: 'Travel', title: 'Getting to Colorado',
+    sub: 'Flight benefits usually mean flying standby: you get a seat only if one is open, and plans can change at the gate.',
+    qs: [
+      ['t', 'Standby_Experience', 'Have you flown standby before? How did it go?'],
+      ['t', 'Bumped_Flight', 'If you got bumped and had to wait hours for the next flight, or come back the next day, could your schedule absorb that?'],
+      ['t', 'Airport_Access', 'How far are you from your nearest airport, and how would you get there?'],
+      ['r', 'Flying_Alone', 'Are you comfortable flying alone, including early morning or late night flights?',
+        ['Yes', 'Mostly, with some limits', 'No']],
+      ['t', 'Flying_With_Kids', 'Would you be willing to fly with one or more of the kids, for example bringing a child to Texas or helping the family travel together?'],
+      ['t', 'Extra_Days', 'If a flight home fell through, could you stay an extra day or two without it causing a problem at work or home?']
+    ]},
+  { key: 'Kids', title: 'Your experience with kids',
+    sub: 'Four kids at four very different stages need four kinds of help. Be honest about where you are strong and where you would need a walkthrough.',
+    qs: [
+      ['t', 'Childcare_Experience', 'Tell us about your experience caring for children. Whose kids, what ages, and how recently?'],
+      ['m', 'Comfort', 'Rate your comfort with each of these.',
+        [['Infant', 'Infant: bottles, diapers, safe sleep, soothing'],
+         ['Age_4', '4-year-old: potty help, meals, naps, constant supervision'],
+         ['Age_6_Routine', '6-year-old: following an established routine closely'],
+         ['Age_11', '11-year-old: homework, rides, activities, real conversation'],
+         ['All_Four_Few_Hours', 'All four at once, on your own, for a few hours'],
+         ['All_Four_Overnight', 'All four on your own, overnight'],
+         ['Bedtime', 'Bedtime for all four'],
+         ['School_Runs', 'School drop-off and pick-up']],
+        ['Very comfortable', 'With a walkthrough', 'Not comfortable']],
+      ['t', 'Three_Plus_Solo', 'Have you ever cared for three or more children by yourself? What was the hardest part?'],
+      ['r', 'CPR_First_Aid', 'Are you CPR or first aid certified?',
+        ['Yes, currently certified', 'Not now, but I would take a class', 'No']],
+      ['t', 'Driving', 'Do you have a valid driver’s license, and are you comfortable driving in snow and installing car seats?'],
+      ['c', 'Household_Jobs', 'Which household jobs would you take on without being asked? Pick any.',
+        ['Cooking', 'Laundry', 'Dishes', 'Tidying', 'Grocery runs']],
+      ['t', 'Physical_Limits', 'Is there anything you physically cannot do, such as lifting a child, getting up through the night, or keeping up with a runner?']
+    ]},
+  { key: 'Support', title: 'Supporting our 6-year-old',
+    sub: 'Steady, patient, predictable care is where the right person makes the biggest difference.',
+    qs: [
+      ['t', 'Autism_Experience', 'What experience do you have with autistic children or children with significant support needs? None is an acceptable answer.'],
+      ['t', 'Meltdowns', 'How do you respond when a child is overwhelmed or melting down, and nothing you try seems to work?'],
+      ['t', 'Following_Routines', 'Routines here are followed exactly, even when they seem unnecessary to an outsider. How do you feel about doing things our way rather than yours?'],
+      ['t', 'Willing_To_Learn', 'Are you willing to learn before your first visit: a video call walkthrough, written routines, how our child communicates, what triggers distress and what calms it?'],
+      ['r', 'Therapy_Session', 'Would you sit in on a therapy session or talk with a therapist to learn the strategies we use?',
+        ['Yes', 'Maybe', 'No']],
+      ['t', 'Supervision', 'Some children wander or bolt. Can you commit to eyes-on supervision, including in public places?'],
+      ['t', 'Public_Reactions', 'How do you handle stares or comments from strangers when a child is having a hard time in public?'],
+      ['t', 'Building_Trust', 'Trust takes time. Are you willing to come for several visits where your main job is simply being a calm, familiar presence?'],
+      ['t', 'Competing_Needs', 'If the other three need you at the same moment our 6-year-old does, how would you decide what comes first?']
+    ]},
+  { key: 'Scenario', title: 'What would you do?',
+    sub: 'There are no trick questions here. Describe what you would actually do, step by step.',
+    qs: [
+      ['t', 'Dinner_Hour', 'It is 5:30 pm. The baby is crying and hungry, the 4-year-old just spilled juice across the floor, the 6-year-old is becoming distressed by the noise, and the 11-year-old needs help with homework due tomorrow. You are the only adult home. Walk us through the next 15 minutes.'],
+      ['t', 'Grocery_Store', 'You are at the grocery store with the 4-year-old and the 6-year-old. The 6-year-old drops to the floor and will not move. What do you do?'],
+      ['t', 'Bedtime_Disagreement', 'Mom asks you to handle bedtime in a way you think is too strict or too lenient. What do you do?'],
+      ['t', 'Eleven_Year_Old', 'The 11-year-old tells you they feel like they never get any attention. What do you say, and what do you do about it during your visit?'],
+      ['t', 'Exhausted_Morning', 'You have been up twice in the night with the baby and you are exhausted. The kids wake at 6 am. How do you handle the day?'],
+      ['t', 'Stuck_Two_Days', 'Your flight home is full and you are stuck two extra days. How do you spend them?']
+    ]},
+  { key: 'Commitment', title: 'Commitment and expectations',
+    sub: 'The benefit is a thank-you for showing up, so it helps to agree on what showing up means.',
+    qs: [
+      ['t', 'Why_You', 'In your own words, why do you want this spot?'],
+      ['t', 'Helping_vs_Personal_Travel', 'Roughly what share of your flights would be to Colorado to help, and what share would be personal travel?'],
+      ['t', 'Minimum_Visits', 'What is the minimum number of helping visits you would commit to for the year?'],
+      ['r', 'Your_Role', 'When you visit, how do you see yourself?',
+        ['A guest', 'A helper', 'A second pair of parenting hands']],
+      ['t', 'Role_Day_To_Day', 'What does that look like day to day?'],
+      ['t', 'What_You_Need', 'Do you need your own room, a car, or time off during a visit? What would you need to be at your best?'],
+      ['r', 'Midyear_Check_In', 'Are you comfortable with a check-in halfway through the year to see whether the arrangement is working for everyone?',
+        ['Yes', 'No']],
+      ['t', 'If_Not_Chosen', 'If you are not chosen this year, would you still be willing to help when you can?'],
+      ['t', 'Anything_Else', 'Is there anything else we should know, or anything you want to ask us?']
+    ]}
+];
+
+function el(tag, cls, text) {
+  var e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+function optionRow(type, name, value) {
+  var lab = el('label', 'opt');
+  var inp = document.createElement('input');
+  inp.type = type; inp.name = name; inp.value = value;
+  lab.appendChild(inp);
+  lab.appendChild(document.createTextNode(value));
+  return lab;
+}
+
+(function build() {
+  var host = document.getElementById('sections');
+  SECTIONS.forEach(function (s, si) {
+    var sec = el('section');
+    sec.appendChild(el('h2', null, s.title));
+    sec.appendChild(el('p', 'sub', s.sub));
+    sec.appendChild(el('div', 'rule'));
+    s.qs.forEach(function (q, qi) {
+      var name = (si + 1) + '.' + (qi + 1) + '_' + q[1];
+      var wrap = el('div', 'q');
+      var isText = q[0] === 't';
+      var lab = el(isText ? 'label' : 'div', isText ? null : 'qlabel');
+      lab.appendChild(el('span', 'num', (qi + 1) + '.'));
+      lab.appendChild(document.createTextNode(' ' + q[2]));
+      wrap.appendChild(lab);
+      if (isText) {
+        var ta = document.createElement('textarea');
+        ta.name = name; ta.id = 'f_' + si + '_' + qi;
+        lab.htmlFor = ta.id;
+        wrap.appendChild(ta);
+      } else if (q[0] === 'r' || q[0] === 'c') {
+        var box = el('div', 'opts');
+        q[3].forEach(function (o) { box.appendChild(optionRow(q[0] === 'r' ? 'radio' : 'checkbox', name, o)); });
+        wrap.appendChild(box);
+      } else {
+        q[3].forEach(function (row) {
+          var r = el('div', 'rate');
+          r.appendChild(el('div', 'task', row[1]));
+          var box = el('div', 'opts');
+          q[4].forEach(function (o) { box.appendChild(optionRow('radio', name + '_' + row[0], o)); });
+          r.appendChild(box);
+          wrap.appendChild(r);
+        });
+      }
+      sec.appendChild(wrap);
+    });
+    host.appendChild(sec);
+  });
+})();
+
+document.getElementById('appForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var form = e.target;
+  var err = document.getElementById('errMsg');
+  var btn = document.getElementById('submitBtn');
+  err.classList.remove('show');
+
+  var missing = ['fName', 'fPhone', 'fCity'].filter(function (id) {
+    return !document.getElementById(id).value.trim();
+  });
+  if (missing.length) {
+    err.textContent = 'Please add your name, phone number, and the city you would fly from before sending.';
+    err.classList.add('show');
+    document.getElementById(missing[0]).focus();
+    return;
+  }
+
+  document.getElementById('subjectField').value =
+    document.getElementById('fName').value.trim() + ' — Flight Benefits Companion Application';
+
+  // Join multi-select answers into one field so none are dropped
+  var raw = new FormData(form);
+  var merged = {};
+  var order = [];
+  raw.forEach(function (v, k) {
+    if (k in merged) { merged[k] += ', ' + v; }
+    else { merged[k] = v; order.push(k); }
+  });
+  var data = new FormData();
+  order.forEach(function (k) { data.append(k, merged[k]); });
+
+  btn.disabled = true;
+  btn.textContent = 'Sending…';
+
+  function fail() {
+    btn.disabled = false;
+    btn.textContent = 'Send my application';
+    err.textContent = 'Something went wrong and your answers did not send. Please try again in a moment. Your answers are still on this page, so do not close it.';
+    err.classList.add('show');
+  }
+
+  fetch('https://api.web3forms.com/submit', { method: 'POST', body: data })
+    .then(function (res) { return res.json(); })
+    .then(function (json) {
+      if (json.success) {
+        form.style.display = 'none';
+        document.querySelector('.intro').style.display = 'none';
+        document.getElementById('thanksMsg').classList.add('show');
+        window.scrollTo(0, 0);
+      } else { fail(); }
+    })
+    .catch(fail);
+});
+</script>
+
+<script id="pmtp-quote-beacon">
+(function(){
+  var C = {"url":"https://pmtp.eliteparadiseplanners.com/api/quote-response","agent":"Christina Garcia","file":"flight-benefits-application-1f7a.html"};
+  function send(obj){
+    try{
+      if(!obj || typeof obj !== 'object') return;
+      var body = JSON.stringify({ agent:C.agent, file:C.file, payload:obj, kind:'approval' });
+      if(body.length > 20000) return;
+      fetch(C.url, { method:'POST', headers:{'Content-Type':'application/json'}, body:body, keepalive:true, mode:'cors' }).catch(function(){});
+    }catch(e){}
+  }
+  // 1. the page fetches Web3Forms
+  var _fetch = window.fetch;
+  if (typeof _fetch === 'function'){
+    window.fetch = function(input, init){
+      try{
+        var u = (typeof input === 'string') ? input : (input && input.url) || '';
+        if (u.indexOf('web3forms.com') > -1 && init && init.body){
+          var b = init.body;
+          if (typeof b === 'string'){ try{ send(JSON.parse(b)); }catch(e){} }
+          else if (typeof FormData !== 'undefined' && b instanceof FormData){
+            var o = {}; b.forEach(function(v,k){ if(typeof v === 'string') o[k]=v; }); send(o);
+          }
+        }
+      }catch(e){}
+      return _fetch.apply(this, arguments);
+    };
+  }
+  // 2. the page submits a real form straight to Web3Forms
+  document.addEventListener('submit', function(ev){
+    try{
+      var f = ev.target;
+      if(!f || String(f.action||'').indexOf('web3forms.com') < 0) return;
+      var o = {}; new FormData(f).forEach(function(v,k){ if(typeof v === 'string') o[k]=v; }); send(o);
+    }catch(e){}
+  }, true);
+})();
+</script>
+</body>
+</html>
